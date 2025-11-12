@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rutas Inteligencia Artificial</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background-color: #004a8f;
+      color: white;
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    .user-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: white;
+    }
+
+    /* ====== HERO (Carrusel) ====== */
+    .hero {
+      position: relative;
+      height: 350px;
+      overflow: hidden;
+    }
+
+    .hero img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: slideShow 18s infinite;
+    }
+
+    .hero img:nth-child(1) { animation-delay: 0s; }
+    .hero img:nth-child(2) { animation-delay: 6s; }
+    .hero img:nth-child(3) { animation-delay: 12s; }
+
+    @keyframes slideShow {
+      0%, 33% { opacity: 1; }
+      40%, 100% { opacity: 0; }
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: rgba(0, 74, 143, 0.55);
+      color: white;
+      text-align: center;
+      flex-direction: column;
+      z-index: 2;
+    }
+
+    .overlay h2 {
+      margin-bottom: 15px;
+      font-size: 22px;
+      letter-spacing: 1px;
+    }
+
+    .search-box {
+      background-color: white;
+      border-radius: 25px;
+      display: flex;
+      align-items: center;
+      padding: 6px 12px;
+      width: 260px;
+    }
+
+    .search-box input {
+      border: none;
+      outline: none;
+      flex: 1;
+      padding: 6px;
+      font-size: 14px;
+    }
+
+    .search-box button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #004a8f;
+      font-size: 18px;
+    }
+
+    /* ====== FEATURES ====== */
+    .features {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      padding: 60px 20px;
+      gap: 60px;
+    }
+
+    .feature {
+      max-width: 320px;
+      text-align: center;
+    }
+
+    .feature i {
+      font-size: 38px;
+      color: #004a8f;
+      margin-bottom: 10px;
+    }
+
+    .feature h3 {
+      color: #004a8f;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .feature p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* ====== SOBRE NOSOTROS ====== */
+    .about {
+      background-color: #f0f4f8;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .about h2 {
+      color: #004a8f;
+      margin-bottom: 15px;
+      font-size: 22px;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      color: #333;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    /* ====== TESTIMONIOS ====== */
+    .testimonios {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .testimonios h2 {
+      color: #004a8f;
+      margin-bottom: 30px;
+      font-size: 22px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 280px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      border-radius: 50%;
+      margin-bottom: 10px;
+      width: 80px;
+      height: 80px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    .card h4 {
+      margin-top: 10px;
+      color: #004a8f;
+      font-weight: 600;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background-color: #004a8f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    /* ====== RESPONSIVE ====== */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 8px;
+      }
+
+      .hero {
+        height: 250px;
+      }
+
+      .features {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>RUTAS INTELIGENCIA ARTIFICIAL</h1>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Destinos</a>
+      <a href="#">Promociones</a>
+      <a href="#">Contacto</a>
+    </nav>
+    <div class="user-icon"></div>
+  </header>
+
+  <!-- ====== HERO (Carrusel) ====== -->
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Playa">
+    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Lavanda">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Montañas">
+    <div class="overlay">
+      <h2>CONSULTA DESTINOS DISPONIBLES</h2>
+      <div class="search-box">
+        <input type="text" placeholder="Escribe un destino">
+        <button>&#128269;</button> <!-- Icono lupa -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURES ====== -->
+  <section class="features">
+    <div class="feature">
+      <i>&#128205;</i> <!-- 📍 -->
+      <h3>Adaptabilidad de búsqueda</h3>
+      <p>Se utilizan los mejores métodos en función de tus necesidades, requerimientos o gustos para tu próximo viaje.</p>
+    </div>
+
+    <div class="feature">
+      <i>&#9992;&#65039;</i> <!-- ✈️ -->
+      <h3>Tu viaje, tu ruta</h3>
+      <p>Nos adaptamos a cualquier plan, incluso si quieres visitar toda una ciudad o simplemente disfrutar del paisaje hasta llegar a tu destino.</p>
+    </div>
+  </section>
+
+  <!-- ====== SOBRE NOSOTROS ====== -->
+  <section class="about">
+    <h2>¿Por qué elegir Rutas IA?</h2>
+    <p>Somos una plataforma impulsada por inteligencia artificial que encuentra los destinos ideales para ti,
+      basándose en tus gustos, presupuesto y estilo de viaje. Te ayudamos a descubrir experiencias únicas y
+      rutas personalizadas en cualquier parte del mundo.</p>
+  </section>
+
+  <!-- ====== TESTIMONIOS ====== -->
+  <section class="testimonios">
+    <h2>Lo que dicen nuestros viajeros</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://i.pravatar.cc/100?img=1" alt="usuario">
+        <p>“La IA me recomendó un viaje a Grecia y fue espectacular. Todo personalizado.”</p>
+        <h4>- Mc Queen</h4>
+      </div>
+      <div class="card">
+        <img src="https://i.pravatar.cc/100?img=5" alt="usuario">
+        <p>“Encontré destinos que ni imaginaba y ajustados a mi presupuesto.”</p>
+        <h4>- Bebita Fiu Fiu</h4>
+      </div>
+      <div class="card">
+        <img src="https://i.pravatar.cc/100?img=7" alt="usuario">
+        <p>“Me encantó cómo el sistema sugiere rutas diferentes cada vez. 10/10.”</p>
+        <h4>- Men In Black</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>© 2025 Rutas Inteligencia Artificial | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>

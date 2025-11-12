@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centro Educativo | Rutas Inteligencia Artificial</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background-color: #004a8f;
+      color: white;
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    /* ====== HERO ====== */
+    .hero {
+      background: linear-gradient(to right, #004a8f, #0073d1);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    /* ====== CONTENEDOR PRINCIPAL ====== */
+    .container {
+      padding: 50px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card i {
+      font-size: 40px;
+      color: #004a8f;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .card h3 {
+      color: #004a8f;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ====== BLOQUE ANIMACIÓN CONCEPTUAL ====== */
+    .animation-section {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      margin: 0 40px 60px 40px;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .animation-section h3 {
+      color: #004a8f;
+      margin-bottom: 20px;
+    }
+
+    .graph {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .node {
+      width: 60px;
+      height: 60px;
+      background-color: #004a8f;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 600;
+      font-size: 16px;
+      position: relative;
+      animation: pulse 3s infinite ease-in-out;
+    }
+
+    .node::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: -40px;
+      width: 40px;
+      height: 2px;
+      background-color: #004a8f;
+    }
+
+    .node:last-child::after {
+      display: none;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); background-color: #004a8f; }
+      50% { transform: scale(1.15); background-color: #0073d1; }
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background-color: #004a8f;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      .animation-section {
+        margin: 0 20px 50px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>RUTAS INTELIGENCIA ARTIFICIAL</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#">Destinos</a>
+      <a href="#">Promociones</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <h2>Centro Educativo de Algoritmos</h2>
+    <p>Conoce cómo la inteligencia artificial calcula la mejor ruta para ti.</p>
+  </section>
+
+  <!-- ====== TARJETAS DE ALGORITMOS ====== -->
+  <section class="container">
+    <div class="card">
+      <i>⭐</i>
+      <h3>Algoritmo A*</h3>
+      <p>Utiliza heurísticas para estimar la distancia hacia el destino. Es uno de los más eficientes y usados para calcular rutas óptimas en tiempo real.</p>
+    </div>
+
+    <div class="card">
+      <i>📍</i>
+      <h3>Dijkstra</h3>
+      <p>Explora todas las rutas posibles y selecciona la más corta sin usar heurísticas. Ideal cuando se requiere precisión absoluta.</p>
+    </div>
+
+    <div class="card">
+      <i>🔎</i>
+      <h3>Búsqueda en Amplitud (BFS)</h3>
+      <p>Explora todos los caminos nivel por nivel, garantizando encontrar la ruta más corta si todos los costos son iguales.</p>
+    </div>
+
+    <div class="card">
+      <i>🧭</i>
+      <h3>Búsqueda en Profundidad (DFS)</h3>
+      <p>Explora rutas más largas antes de retroceder, útil para analizar escenarios o explorar múltiples caminos sin costo uniforme.</p>
+    </div>
+  </section>
+
+  <!-- ====== ANIMACIÓN CONCEPTUAL ====== -->
+  <section class="animation-section">
+    <h3>Visualización conceptual de la búsqueda</h3>
+    <p style="font-size:14px; color:#555; max-width:700px; margin:0 auto;">
+      A continuación se muestra una representación simplificada del proceso que sigue la IA al explorar los nodos hasta encontrar la ruta más eficiente.
+    </p>
+
+    <div class="graph">
+      <div class="node">A</div>
+      <div class="node">B</div>
+      <div class="node">C</div>
+      <div class="node">D</div>
+      <div class="node">E</div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>&copy; 2025 Rutas Inteligencia Artificial | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>

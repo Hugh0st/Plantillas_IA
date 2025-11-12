@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soporte y Feedback | Rutas Inteligencia Artificial</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f6f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* ====== HEADER ====== */
+    header {
+      background-color: #004a8f;
+      color: white;
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    /* ====== HERO ====== */
+    .hero {
+      background: linear-gradient(to right, #004a8f, #0073d1);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 15px;
+      opacity: 0.9;
+    }
+
+    /* ====== CONTENEDOR PRINCIPAL ====== */
+    .container {
+      padding: 50px 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      color: #004a8f;
+      font-size: 20px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #f0f4f8;
+      padding-bottom: 5px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ====== FORMULARIO ====== */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    input, textarea, select {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: none;
+    }
+
+    button {
+      background-color: #004a8f;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      margin-top: 5px;
+    }
+
+    button:hover {
+      background-color: #0060c4;
+    }
+
+    /* ====== FAQ ====== */
+    .faq-item {
+      margin-bottom: 10px;
+    }
+
+    .faq-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #004a8f;
+      margin-bottom: 5px;
+    }
+
+    .faq-item p {
+      margin: 8px 0 0 10px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* ====== CONTACTO ====== */
+    .contact-info {
+      text-align: center;
+      padding: 40px 20px 60px 20px;
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      margin: 0 40px 50px 40px;
+    }
+
+    .contact-info h3 {
+      color: #004a8f;
+      margin-bottom: 15px;
+    }
+
+    .contact-info p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    .contact-info a {
+      color: #0073d1;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      background-color: #004a8f;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      .contact-info {
+        margin: 0 20px 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header>
+    <h1>RUTAS INTELIGENCIA ARTIFICIAL</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#">Destinos</a>
+      <a href="#">Promociones</a>
+      <a href="#">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero">
+    <h2>Centro de Soporte y Retroalimentación</h2>
+    <p>¿Tienes dudas, sugerencias o encontraste un error? Estamos aquí para ayudarte.</p>
+  </section>
+
+  <!-- ====== CONTENIDO PRINCIPAL ====== -->
+  <section class="container">
+
+    <!-- FORMULARIO -->
+    <div class="card">
+      <h3>Enviar comentario o reporte</h3>
+      <p>Compártenos tu experiencia, sugiere mejoras o informa de algún problema que hayas detectado.</p>
+      <form>
+        <label for="tipo">Tipo de mensaje:</label>
+        <select id="tipo">
+          <option>Sugerencia</option>
+          <option>Reporte de error</option>
+          <option>Consulta general</option>
+        </select>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Tu nombre...">
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" placeholder="correo@ejemplo.com">
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" placeholder="Escribe aquí tu mensaje..."></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <div class="card">
+      <h3>Preguntas frecuentes (FAQ)</h3>
+      <div class="faq-item">
+        <details>
+          <summary>¿Cómo calcula la IA la mejor ruta?</summary>
+          <p>El sistema utiliza distintos algoritmos de búsqueda (como A* o Dijkstra) que evalúan tiempo, distancia y preferencias del usuario.</p>
+        </details>
+      </div>
+      <div class="faq-item">
+        <details>
+          <summary>¿Puedo guardar mis rutas favoritas?</summary>
+          <p>Sí, en tu perfil podrás ver el historial de rutas y guardar las que más utilices.</p>
+        </details>
+      </div>
+      <div class="faq-item">
+        <details>
+          <summary>¿Qué hago si el mapa no carga?</summary>
+          <p>Verifica tu conexión a internet y habilita el permiso de ubicación. Si el problema persiste, contáctanos por correo.</p>
+        </details>
+      </div>
+      <div class="faq-item">
+        <details>
+          <summary>¿Mis datos personales están seguros?</summary>
+          <p>Sí, tu información está protegida y no se comparte con terceros. Solo se utiliza para personalizar tus rutas.</p>
+        </details>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ====== CONTACTO DIRECTO ====== -->
+  <section class="contact-info">
+    <h3>¿Necesitas ayuda personalizada?</h3>
+    <p>Puedes contactarnos directamente a través de los siguientes medios:</p>
+    <p>
+      📧 Correo: <a href="agreval.escom@gmail.com">agreval.escom@gmail.com</a><br>
+      💬 Chat en vivo: disponible de <strong>9:00 a 18:00</strong> (hora México)<br>
+      ☎️ Teléfono: <strong>+52 56 1372 8265</strong>
+    </p>
+    <p>Nos comprometemos a responder tus mensajes en menos de 24 horas hábiles.</p>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer>
+    <p>&copy; 2025 Rutas Inteligencia Artificial | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
